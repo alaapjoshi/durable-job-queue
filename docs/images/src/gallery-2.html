@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf-8><style>*{box-sizing:border-box;margin:0}body{background:#0F172A;color:#F8FAFC;font-family:Inter,system-ui,-apple-system,sans-serif;width:1600px;height:1000px;padding:64px;position:relative;overflow:hidden}
+.chip{display:inline-block;color:#38BDF8;border:2px solid #38BDF8;border-radius:999px;padding:6px 18px;margin-right:12px;font-size:22px}
+.term{background:#1E293B;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.45);overflow:hidden}
+.bar{background:#0b1222;height:38px;display:flex;align-items:center;padding-left:16px;gap:8px}.bar i{width:12px;height:12px;border-radius:50%;background:#475569;display:block}
+pre{font:28px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;color:#F8FAFC;padding:24px 28px;white-space:pre-wrap;word-break:break-word}.m{color:#94A3B8}</style><div style="font-size:48px;font-weight:800;margin-bottom:40px">Tests cover retries, crashes, and rate limits</div><div class="term"><div class="bar"><i></i><i></i><i></i></div><pre><span class="m">$ python3 -m unittest -v 2&gt;&amp;1 | head -14</span>
+test_crashed_worker_lease_expires (test_jobqueue.T.test_crashed_worker_lease_expires) ... ok
+test_delayed_job_waits (test_jobqueue.T.test_delayed_job_waits) ... ok
+test_no_double_delivery_while_leased (test_jobqueue.T.test_no_double_delivery_while_leased) ... ok
+test_retry_backoff_then_dead_letter (test_jobqueue.T.test_retry_backoff_then_dead_letter) ... ok
+test_token_bucket (test_jobqueue.T.test_token_bucket) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK</pre></div>
