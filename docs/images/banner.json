@@ -1,0 +1,25 @@
+{
+ "title": "Durable Job Queue",
+ "eyebrow": "Python library",
+ "tagline": "Schedule and retry background jobs in Python with SQLite.",
+ "chips": [
+  "Python",
+  "SQLite",
+  "unittest"
+ ],
+ "accent": "#67E8F9",
+ "stats": [
+  [
+   "5",
+   "passing tests"
+  ],
+  [
+   "0",
+   "dependencies"
+  ],
+  [
+   "SQLite",
+   "durable storage"
+  ]
+ ]
+}
